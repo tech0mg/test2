@@ -45,7 +45,9 @@ next-env.d.ts
 .turbo
 
 # Claude Code
-.claude/
+.claude/*
+# プロジェクト共有のスキルは追跡する（ローカル設定は引き続き無視）
+!.claude/skills/
 
 # Temporary image files in root (use public/assets/ instead)
 /*.eps
